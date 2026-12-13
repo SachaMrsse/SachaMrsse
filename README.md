@@ -29,7 +29,7 @@ This GitHub is my space to explore, learn and build through personal projects.
 - Startup and company analysis.
 - Financial modelling and valuation case studies.
 - AI experiments and automated workflows.
-- Personal projects, like this [portfolio](https://github.com/SachaMrsse/portfolio), built with Next.js and TypeScript.
+- Personal projects, like this [portfolio](https://github.com/SachaMrsse/personal-website), built with Next.js and TypeScript.
 - Small web applications and useful tools.
 
 I enjoy turning ideas into practical projects, with a focus on making things useful, intuitive and well-designed.
